@@ -30,10 +30,17 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Prabhupāda Books — Original Teachings Online" },
-      { name: "description", content: "The complete original teachings of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda — books, lectures, conversations, and letters." },
+      {
+        name: "description",
+        content:
+          "The complete original teachings of His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda — books, lectures, conversations, and letters.",
+      },
       { name: "author", content: "Prabhupāda Books" },
       { property: "og:title", content: "Prabhupāda Books — Original Teachings Online" },
-      { property: "og:description", content: "Study the complete original teachings of Śrīla Prabhupāda online." },
+      {
+        property: "og:description",
+        content: "Study the complete original teachings of Śrīla Prabhupāda online.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },

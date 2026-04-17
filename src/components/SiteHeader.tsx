@@ -35,9 +35,9 @@ export function SiteHeader() {
               The Original Teachings of His Divine Grace.
             </h1>
             <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-              A comprehensive resource to study the complete, original, unedited teachings of
-              His Divine Grace A.C. Bhaktivedanta Swami Prabhupāda — books, lectures,
-              conversations, letters, and more.
+              A comprehensive resource to study the complete, original, unedited teachings of His
+              Divine Grace A.C. Bhaktivedanta Swami Prabhupāda — books, lectures, conversations,
+              letters, and more.
             </p>
 
             {/* Search bar */}

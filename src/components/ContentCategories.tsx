@@ -4,10 +4,20 @@ import { motion } from "framer-motion";
 const categories = [
   { icon: BookOpen, label: "Books", count: "80+ volumes", desc: "Complete original editions" },
   { icon: Mic, label: "Lectures", count: "1,500+", desc: "Classes on scriptures" },
-  { icon: MessageCircle, label: "Conversations", count: "900+", desc: "Morning walks & room talks" },
+  {
+    icon: MessageCircle,
+    label: "Conversations",
+    count: "900+",
+    desc: "Morning walks & room talks",
+  },
   { icon: Mail, label: "Letters", count: "7,000+", desc: "Personal correspondence" },
   { icon: FileText, label: "Essays & Articles", count: "100+", desc: "Published writings" },
-  { icon: Newspaper, label: "Back to Godhead", count: "1944–1960", desc: "Original magazine issues" },
+  {
+    icon: Newspaper,
+    label: "Back to Godhead",
+    count: "1944–1960",
+    desc: "Original magazine issues",
+  },
 ];
 
 export function ContentCategories() {

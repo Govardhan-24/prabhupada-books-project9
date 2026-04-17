@@ -6,8 +6,8 @@ export function SiteFooter() {
       <div className="mx-auto max-w-7xl px-6 py-10">
         <div className="flex flex-col items-center gap-4 text-center">
           <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
-            The complete, original, unedited teachings of His Divine Grace A.C. Bhaktivedanta
-            Swami Prabhupāda — Founder-Ācārya of the International Society for Krishna Consciousness.
+            The complete, original, unedited teachings of His Divine Grace A.C. Bhaktivedanta Swami
+            Prabhupāda — Founder-Ācārya of the International Society for Krishna Consciousness.
           </p>
           <a
             href="#"
