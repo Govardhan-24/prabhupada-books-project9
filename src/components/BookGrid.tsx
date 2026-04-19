@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
@@ -30,7 +32,7 @@ export function BookGrid() {
           >
             <div className="overflow-hidden rounded-lg shadow-md transition-shadow duration-300 group-hover:shadow-xl">
               <img
-                src={book.image}
+                src={book.image.src}
                 alt={book.title}
                 loading="lazy"
                 width={320}

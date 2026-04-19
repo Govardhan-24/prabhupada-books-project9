@@ -1,3 +1,5 @@
+"use client";
+
 import { BookOpen, Mic, MessageCircle, Mail, FileText, Newspaper } from "lucide-react";
 import { motion } from "framer-motion";
 

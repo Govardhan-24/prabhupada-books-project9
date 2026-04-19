@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { Search, Settings, User } from "lucide-react";
 import logoMedallion from "@/assets/Srila-Prabhupada-pic.jpg";
 
@@ -7,8 +7,14 @@ export function SiteHeader() {
     <header className="w-full">
       {/* Top bar */}
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-        <Link to="/" className="flex items-center gap-3">
-          <img src={logoMedallion} alt="Logo" width={48} height={48} className="h-12 w-12" />
+        <Link href="/" className="flex items-center gap-3">
+          <img
+            src={logoMedallion.src}
+            alt="Logo"
+            width={48}
+            height={48}
+            className="h-12 w-12"
+          />
           <span className="font-heading text-2xl font-bold tracking-tight text-foreground">
             Prabhupāda Books
           </span>
@@ -52,7 +58,7 @@ export function SiteHeader() {
           </div>
 
           <img
-            src={logoMedallion}
+            src={logoMedallion.src}
             alt="Spiritual medallion"
             width={240}
             height={240}
@@ -75,7 +81,7 @@ export function SiteHeader() {
           ].map((item) => (
             <Link
               key={item.label}
-              to={item.to}
+              href={item.to}
               className="px-4 py-3 text-sm font-medium text-nav-text/80 transition-colors hover:text-nav-text"
             >
               {item.label}
